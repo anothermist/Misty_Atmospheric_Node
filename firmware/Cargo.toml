@@ -1,6 +1,6 @@
 [package]
 name = "misty-atmospheric-node"
-version = "0.0.1-dev"
+version = "0.0.0-dev.2"
 authors = ["anothermist <mistanother@gmail.com>"]
 edition = "2021"
 resolver = "2"
@@ -19,9 +19,8 @@ opt-level = "z"
 
 [dependencies]
 log = "0.4"
-esp-idf-svc = { version = "0.54", features = ["critical-section", "embassy-time-driver", "embassy-sync"] }
-# Remove `generic-queue-8` if you plan to use `embassy-time` WITH `embassy-executor`
-embassy-time = { version = "0.5", features = ["generic-queue-8"] }
+esp-idf-svc = { version = "0.54", features = ["critical-section"] }
+bme280 = "=0.5.1"
 
 [build-dependencies]
 embuild = "0.33.7"
