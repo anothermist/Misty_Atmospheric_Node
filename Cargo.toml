@@ -1,6 +1,6 @@
 [package]
 name = "misty-atmospheric-node"
-version = "0.0.0-dev.2"
+version = "0.0.0"
 authors = ["anothermist <mistanother@gmail.com>"]
 edition = "2021"
 resolver = "2"

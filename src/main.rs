@@ -12,7 +12,7 @@ fn main() -> Result<(), EspError> {
     esp_idf_svc::sys::link_patches();
     esp_idf_svc::log::EspLogger::initialize_default();
 
-    println!("Misty Atmospheric Node 0.0.002");
+    println!("Misty Atmospheric Node 0.0.0");
 
     let p = Peripherals::take()?;
 
